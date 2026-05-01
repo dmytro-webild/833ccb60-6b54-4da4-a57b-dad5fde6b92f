@@ -72,7 +72,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-posing-studio_23-2148532568.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-posing-studio_23-2148532568.jpg?_wi=1",
           imageAlt: "Fashion Model",
         },
         {
@@ -315,7 +315,7 @@ export default function LandingPage() {
           button: {
             text: "Upgrade Now",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-posing-studio_23-2148532568.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-posing-studio_23-2148532568.jpg?_wi=2",
           imageAlt: "premium casual wear lifestyle shoot",
         },
       ]}
